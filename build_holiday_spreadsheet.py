@@ -224,9 +224,11 @@ HK_SCHOOL_ISF = [
     sb("Hong Kong", date(2026, 11, 16), date(2026, 11, 16),
        "ISF Professional Learning Day 1", "ISF Academy",
        notes="ISF PL Day #1 — no school for students. Source: ISF Academic Calendar 2026-27", acad_year="2026/27"),
-    sb("Hong Kong", date(2026, 12, 21), date(2027,  1,  1),
+    sb("Hong Kong", date(2026, 12, 21), date(2027,  1,  3),
        "ISF Winter Break", "ISF Academy",
-       notes="ISF Academy. Incl. Christmas Day 25 Dec, Boxing Day 26 Dec, New Year's Day 1 Jan. School resumes 4 Jan 2027. Source: ISF Academic Calendar 2026-27", acad_year="2026/27"),
+       notes="ISF Academy. Incl. Christmas Day 25 Dec, Boxing Day 26 Dec, New Year's Day 1 Jan. End date corrected 1->3 Jan per 9 Nov 2026 "
+       "audit of official PDF (CCA Session 2 starts 4 Jan, confirming break runs through 3 Jan). School resumes 4 Jan 2027. "
+       "Source: ISF Academic Calendar 2026-27", acad_year="2026/27"),
     sb("Hong Kong", date(2027,  2,  1), date(2027,  2, 12),
        "ISF Lunar New Year Break", "ISF Academy",
        notes="ISF Academy. Incl. LNY Day 1 (6 Feb), Day 3 (8 Feb), Day 4 (9 Feb). School resumes 15 Feb (PL Day). Source: ISF Academic Calendar 2026-27", acad_year="2026/27"),
@@ -247,6 +249,9 @@ HK_SCHOOL_ISF = [
 HK_SCHOOL_GSIS = [
     # German Swiss International School (德瑞國際學校) — School Calendar 2026-27
     # Source: GSIS-School-Calendar2026-2027.pdf — dates are tentative and subject to change
+    # Verified 9 Nov 2026 audit directly against the official GSIS PDF on file (GSIS-School-Calendar2026-2027.pdf)
+    # — a third-party aggregator (sassymamahk.com) had conflicting dates that turned out to be wrong
+    # (appears to conflate GSIS with ESF's calendar); official PDF confirms all dates below unchanged.
     sb("Hong Kong", date(2026, 10,  2), date(2026, 10,  2),
        "GSIS CPD Day 1", "GSIS",
        notes="1st CPD Day — no regular classes for students. Source: GSIS School Calendar 2026-27 (tentative)", acad_year="2026/27"),
