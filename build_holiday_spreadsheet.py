@@ -167,15 +167,15 @@ HK_PH = [
     ph("Hong Kong", date(2027,  3, 27), "Easter Saturday"),
     ph("Hong Kong", date(2027,  3, 29), "Easter Monday"),
     ph("Hong Kong", date(2027,  4,  5), "Ching Ming Festival"),
-    ph("Hong Kong", date(2027,  5,  3), "Labour Day (substitute)", notes="1 May=Sat; substitute Mon 3 May"),
+    ph("Hong Kong", date(2027,  5,  1), "Labour Day", notes="Falls on Sat 1 May 2027 — no weekday substitute given (gazetted 15 May 2026)."),
     ph("Hong Kong", date(2027,  5, 13), "Buddha's Birthday"),
     ph("Hong Kong", date(2027,  6,  9), "Dragon Boat Festival (Tuen Ng)"),
     ph("Hong Kong", date(2027,  7,  1), "HKSAR Establishment Day"),
     ph("Hong Kong", date(2027,  9, 28), "Day following Mid-Autumn Festival", notes="Approx — subject to HK Government gazette"),
     ph("Hong Kong", date(2027, 10,  1), "National Day"),
     ph("Hong Kong", date(2027, 10, 21), "Chung Yeung Festival"),
-    ph("Hong Kong", date(2027, 12, 27), "Christmas Day (substitute)", notes="25 Dec=Sat; sub Mon 27 Dec"),
-    ph("Hong Kong", date(2027, 12, 28), "First Weekday after Christmas", notes="26 Dec=Sun; sub Tue 28 Dec"),
+    ph("Hong Kong", date(2027, 12, 25), "Christmas Day", notes="Falls on Sat 25 Dec 2027 — no weekday substitute given (gazetted 15 May 2026)."),
+    ph("Hong Kong", date(2027, 12, 27), "First Weekday after Christmas Day", notes="26 Dec=Sun; first weekday after Christmas Day is Mon 27 Dec (gazetted 15 May 2026)."),
 ]
 
 HK_SCHOOL_LOCAL = [

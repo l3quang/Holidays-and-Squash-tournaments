@@ -333,13 +333,13 @@ EVENTS = [
        "One of the largest US junior squash events. Source: ussquash.org"),
 
     ev(date(2026, 12, 24), date(2026, 12, 29),
-       "HKFC International Junior Squash Open 2026 (est.)",
+       "HKFC International Junior Squash Open 2026",
        "Squash Association of Hong Kong, China (HKSA)",
        "Hong Kong Football Club & HK Squash Centre, Hong Kong", "Hong Kong",
        "Platinum", "U9/U11/U13/U15/U17/U19 (B&G — 12 categories)",
-       "AJSS Platinum. Verbally confirmed 24-29 Dec 2026. "
-       "Official announcement pending on hksquash.org.hk.",
-       confirmed=False),
+       "AJSS Platinum. Officially confirmed 24-29 Dec 2026 on hksquash.org.hk "
+       "(shifted later vs. 2025's 19-24 Dec edition). "
+       "Source: hksquash.org.hk/public/tournaments/overview/id/394.html (23 Nov 2026 audit)."),
 
     ev(date(2026, 12, 28), date(2026, 12, 30),
        "Scottish Junior Open 2026",
@@ -454,6 +454,14 @@ EVENTS = [
        "World Squash Federation (WSF)", "Karachi, Pakistan", "Pakistan",
        "World Championship", "U23 (B&G)",
        "WSF global event for under-23 players. Source: worldsquash.sport"),
+
+    ev(date(2027,  6, 23), date(2027,  6, 27),
+       "34th Asian Junior Individual Squash Championships 2027",
+       "Asian Squash Federation (ASF)", "Sri Lanka (venue TBC)", "Sri Lanka",
+       "Asian Championship", "U13/U15/U17/U19 (B&G — 8 categories)",
+       "Confirmed on ASF 2026-27 calendar. Distinct from the senior-level "
+       "24th Asian Individual Championships 2027 (Chennai, India — not junior, excluded). "
+       "Source: asiansquash.org (23 Nov 2026 audit)."),
 
     # ── Sep 2026 audit additions (ESF + Squash Canada + England Squash) ──────
 

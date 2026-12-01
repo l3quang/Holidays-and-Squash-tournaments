@@ -761,15 +761,15 @@
       "Start Date": "24 Dec 2026",
       "End Date": "29 Dec 2026",
       "Day": "Thu",
-      "Tournament / Event": "HKFC International Junior Squash Open 2026 (est.)",
+      "Tournament / Event": "HKFC International Junior Squash Open 2026",
       "Level / Status": "Platinum",
-      "Confirmed?": "~ Estimated",
+      "Confirmed?": "✓ Confirmed",
       "Entry Deadline": "",
       "Organiser": "Squash Association of Hong Kong, China (HKSA)",
       "Venue": "Hong Kong Football Club & HK Squash Centre, Hong Kong",
       "Country": "Hong Kong",
       "Age Groups": "U9/U11/U13/U15/U17/U19 (B&G — 12 categories)",
-      "Notes / Source": "AJSS Platinum. Verbally confirmed 24-29 Dec 2026. Official announcement pending on hksquash.org.hk."
+      "Notes / Source": "AJSS Platinum. Officially confirmed 24-29 Dec 2026 on hksquash.org.hk (shifted later vs. 2025's 19-24 Dec edition). Source: hksquash.org.hk/public/tournaments/overview/id/394.html (23 Nov 2026 audit)."
     },
     {
       "Start Date": "28 Dec 2026",
@@ -1204,6 +1204,20 @@
       "Country": "India",
       "Age Groups": "U11/U13/U15/U17/U19 (B&G)",
       "Notes / Source": "Projected from Eastern Slam 2026 ★ by rolling forward one year (dates/venue not yet officially announced for 2027)."
+    },
+    {
+      "Start Date": "23 Jun 2027",
+      "End Date": "27 Jun 2027",
+      "Day": "Wed",
+      "Tournament / Event": "34th Asian Junior Individual Squash Championships 2027",
+      "Level / Status": "Asian Championship",
+      "Confirmed?": "✓ Confirmed",
+      "Entry Deadline": "",
+      "Organiser": "Asian Squash Federation (ASF)",
+      "Venue": "Sri Lanka (venue TBC)",
+      "Country": "Sri Lanka",
+      "Age Groups": "U13/U15/U17/U19 (B&G — 8 categories)",
+      "Notes / Source": "Confirmed on ASF 2026-27 calendar. Distinct from the senior-level 24th Asian Individual Championships 2027 (Chennai, India — not junior, excluded). Source: asiansquash.org (23 Nov 2026 audit)."
     },
     {
       "Start Date": "30 Jun 2027",

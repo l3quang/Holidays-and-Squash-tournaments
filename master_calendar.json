@@ -2185,6 +2185,17 @@
       "Day": "Sat",
       "Holiday / Break": "Labour Day",
       "Type": "Public Holiday",
+      "Country": "Hong Kong",
+      "System / Source": "National",
+      "Acad. Year": "2027",
+      "Notes": "Falls on Sat 1 May 2027 — no weekday substitute given (gazetted 15 May 2026)."
+    },
+    {
+      "Start Date": "1 May 2027",
+      "End Date": "",
+      "Day": "Sat",
+      "Holiday / Break": "Labour Day",
+      "Type": "Public Holiday",
       "Country": "Singapore",
       "System / Source": "National",
       "Acad. Year": "2027",
@@ -2233,17 +2244,6 @@
       "System / Source": "National",
       "Acad. Year": "2027",
       "Notes": ""
-    },
-    {
-      "Start Date": "3 May 2027",
-      "End Date": "",
-      "Day": "Mon",
-      "Holiday / Break": "Labour Day (substitute)",
-      "Type": "Public Holiday",
-      "Country": "Hong Kong",
-      "System / Source": "National",
-      "Acad. Year": "2027",
-      "Notes": "1 May=Sat; substitute Mon 3 May"
     },
     {
       "Start Date": "3 May 2027",
@@ -2900,6 +2900,17 @@
       "Day": "Sat",
       "Holiday / Break": "Christmas Day",
       "Type": "Public Holiday",
+      "Country": "Hong Kong",
+      "System / Source": "National",
+      "Acad. Year": "2027",
+      "Notes": "Falls on Sat 25 Dec 2027 — no weekday substitute given (gazetted 15 May 2026)."
+    },
+    {
+      "Start Date": "25 Dec 2027",
+      "End Date": "",
+      "Day": "Sat",
+      "Holiday / Break": "Christmas Day",
+      "Type": "Public Holiday",
       "Country": "Singapore",
       "System / Source": "National",
       "Acad. Year": "2027",
@@ -2942,12 +2953,12 @@
       "Start Date": "27 Dec 2027",
       "End Date": "",
       "Day": "Mon",
-      "Holiday / Break": "Christmas Day (substitute)",
+      "Holiday / Break": "First Weekday after Christmas Day",
       "Type": "Public Holiday",
       "Country": "Hong Kong",
       "System / Source": "National",
       "Acad. Year": "2027",
-      "Notes": "25 Dec=Sat; sub Mon 27 Dec"
+      "Notes": "26 Dec=Sun; first weekday after Christmas Day is Mon 27 Dec (gazetted 15 May 2026)."
     },
     {
       "Start Date": "28 Dec 2027",
@@ -2959,17 +2970,6 @@
       "System / Source": "National",
       "Acad. Year": "2027",
       "Notes": ""
-    },
-    {
-      "Start Date": "28 Dec 2027",
-      "End Date": "",
-      "Day": "Tue",
-      "Holiday / Break": "First Weekday after Christmas",
-      "Type": "Public Holiday",
-      "Country": "Hong Kong",
-      "System / Source": "National",
-      "Acad. Year": "2027",
-      "Notes": "26 Dec=Sun; sub Tue 28 Dec"
     }
   ]
 }
