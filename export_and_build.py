@@ -130,6 +130,11 @@ SQUASH_COLORS = {
     "Bronze":             {"bg": "#D6E4F7", "text": "#000"},
     "National/Regional":  {"bg": "#F2F2F2", "text": "#000"},
     "Estimated":          {"bg": "#FFE082", "text": "#000"},  # amber override
+    # PSA pro levels
+    "Tour Finals":            {"bg": "#FFC000", "text": "#000"},
+    "Championship Qualifier": {"bg": "#C9B3E0", "text": "#000"},
+    "Copper":                 {"bg": "#F8CBAD", "text": "#000"},
+    "Challenger":             {"bg": "#F2F2F2", "text": "#000"},
 }
 
 # Tab configs: id, label, sheet name, color scheme type, filter fields
@@ -142,6 +147,7 @@ TABS = [
     {"id": "sg",        "label": "Singapore",           "sheet": "Singapore",          "scheme": "type",    "color": "#E2EFDA"},
     {"id": "cn",        "label": "China",               "sheet": "China",              "scheme": "type",    "color": "#F4CCCC"},
     {"id": "squash",    "label": "Squash Junior Events","sheet": "Squash Junior Events","scheme": "squash"},
+    {"id": "psa",       "label": "PSA Events",          "sheet": "PSA Events",          "scheme": "psa"},
 ]
 
 def jstr(obj):
@@ -369,7 +375,7 @@ html = f"""<!DOCTYPE html>
 
 <div class="site-header">
   <h1>Holiday &amp; Squash Junior Calendar — 2026–2027 &nbsp;<span style="font-size:13px;font-weight:400;opacity:.85">Created for my favourite people Ari Bean Wan</span></h1>
-  <p>UK · US · Hong Kong · Singapore · China · International Squash Events &nbsp;·&nbsp; Generated: {datetime.now().strftime("%d %b %Y %H:%M")}</p>
+  <p>UK · US · Hong Kong · Singapore · China · International Squash Events &nbsp;·&nbsp; Generated: {datetime.now().strftime("%d %b %Y %H:%M")} &nbsp;·&nbsp; <a href="gantt.html" style="color:#fff;text-decoration:underline">Gantt timeline view →</a></p>
   <nav class="tab-bar" id="tabBar"></nav>
 </div>
 
@@ -397,6 +403,15 @@ function rowStyle(tab, row) {{
     const est = (row['Confirmed?'] || '').includes('Estimated');
     const lvl = est ? 'Estimated' : (row['Level / Status'] || '');
     const c   = SQUASH_COLORS[lvl] || SQUASH_COLORS['National/Regional'];
+    return `background:${{c.bg}};color:${{c.text}}`;
+  }}
+  if (tab.scheme === 'psa') {{
+    const order = ['World Championships','Tour Finals','Championship Qualifier','Diamond',
+                   'Platinum','Gold','Silver','Bronze','Copper'];
+    const lvls = [row['Level (M)'] || '', row['Level (W)'] || ''];
+    let lvl = 'Challenger';
+    for (const o of order) {{ if (lvls.includes(o)) {{ lvl = o; break; }} }}
+    const c = SQUASH_COLORS[lvl] || SQUASH_COLORS['Challenger'];
     return `background:${{c.bg}};color:${{c.text}}`;
   }}
   if (isISF(row)) return `background:${{ISF_COLOR}}`;
@@ -475,7 +490,7 @@ function buildPanel(tab, sheet) {{
         <button class="view-btn" data-view="calendar">Calendar</button>
       </div>
     </div>
-    ${{(tab.id === 'squash' || tab.id === 'combined') ? buildLegend() : ''}}
+    ${{(tab.id === 'squash' || tab.id === 'combined' || tab.id === 'psa') ? buildLegend(tab.id) : ''}}
     <div class="tbl-wrap">
       <table>
         <thead><tr>${{thHTML}}</tr></thead>
@@ -492,14 +507,18 @@ function buildPanel(tab, sheet) {{
     </div>`;
 }}
 
-function buildLegend() {{
-  const levels = ['World Championship','Asian Championship','Diamond','Platinum',
-                  'Gold','Silver','Bronze','National/Regional'];
+function buildLegend(tabId) {{
+  const levels = tabId === 'psa'
+    ? ['World Championships','Tour Finals','Diamond','Platinum',
+       'Gold','Silver','Bronze','Copper','Challenger']
+    : ['World Championship','Asian Championship','Diamond','Platinum',
+       'Gold','Silver','Bronze','National/Regional'];
   const items = levels.map(lv => {{
     const c = SQUASH_COLORS[lv] || {{}};
     return `<span class="legend-item" style="background:${{c.bg}};color:${{c.text}}">${{esc(lv)}}</span>`;
   }}).join('');
-  const est = `<span class="legend-item" style="background:#FFE082;color:#000">~ Estimated dates</span>`;
+  const est = tabId === 'psa' ? '' :
+    `<span class="legend-item" style="background:#FFE082;color:#000">~ Estimated dates</span>`;
   return `<div class="legend">${{items}}${{est}}</div>`;
 }}
 
@@ -511,6 +530,10 @@ function getFilterFields(tab, sheet) {{
     fields.push({{key:'Country', label:'Country'}}, {{key:'Type', label:'Type'}}, {{key:'Acad. Year', label:'Year'}});
   else if (tab.scheme === 'squash')
     fields.push({{key:'Level / Status', label:'Level'}}, {{key:'Country', label:'Country'}}, {{key:'Confirmed?', label:'Confirmed'}});
+  else if (tab.scheme === 'psa')
+    fields.push({{key:'Tour', label:'Tour'}}, {{key:'Level (M)', label:'Level (M)'}},
+                {{key:'Level (W)', label:'Level (W)'}}, {{key:'Status', label:'Status'}},
+                {{key:'Country', label:'Country'}});
   else
     fields.push({{key:'Type', label:'Type'}}, {{key:'Acad. Year', label:'Year'}});
   return fields.filter(f => sheet.headers.includes(f.key));
